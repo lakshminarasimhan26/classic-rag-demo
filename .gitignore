@@ -1,0 +1,15 @@
+.venv/
+.env
+markdown_docs/
+chroma_db/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyz
+*.pywz
+*.pyzw

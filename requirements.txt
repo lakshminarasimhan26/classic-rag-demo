@@ -1,0 +1,23 @@
+# Web Crawling & Markdown Conversion
+# Note: crawl4ai removed — it pins pillow<11 which conflicts with Python 3.13/3.14.
+# The crawler uses requests + beautifulsoup4 + markdownify instead (same functionality).
+markdownify==0.13.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Vector Database
+# chromadb 1.x dropped pydantic v1 dependency — required for Python 3.13/3.14
+chromadb>=1.0.0
+
+# Embeddings & OpenAI
+openai==1.68.2
+# tiktoken removed — requires Rust compiler to build on Python 3.13/3.14.
+# If needed, install Rust first (https://rustup.rs) then: pip install tiktoken
+
+# Chunking & Text Processing
+langchain-text-splitters==0.3.8
+
+# Utilities
+python-dotenv==1.0.1
+rich==13.9.4
+colorama==0.4.6
